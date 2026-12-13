@@ -4,7 +4,7 @@
     "/test_main.rkll",
     "/test_other.rkll"
   ],
-  "pkgdir": false,
+  "pkgdir": true,
   "pkgs": null,
   "NoSeUsa": 0
 }
