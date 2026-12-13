@@ -2,7 +2,8 @@
   "pkgname": "Test",
   "pkgfiles": [
     "/test_main.rkll",
-    "/test_other.rkll"
+    "/test_other.rkll",
+    "/include/some.rkll"
   ],
   "pkgdir": true,
   "pkgs": null,
