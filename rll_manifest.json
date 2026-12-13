@@ -1,8 +1,0 @@
-{
-  "pkgname": "Test",
-  "pkgfiles": [
-    "/test_main.rkll"
-  ],
-  "pkgdir": false,
-  "pkgs": null
-}
