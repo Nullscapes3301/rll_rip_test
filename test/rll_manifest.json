@@ -1,6 +1,6 @@
 {
   "pkgname": "Test",
-  "pkginfo": "Repositorio de prueba de distintos aspectos de la instalacion de modulos de RLL.",
+  "pkginfo": "Repositorio de prueba de distintos aspectos de la instalacion de modulos de RLL.\nIncluye rutas sospechosas a proposito con la intencion de probar que tan seguro es el instalador.\nRecuerda: Si se esta descargando desde la URL oficial de github de Nullscapes3301 no hay riesgo!",
   "pkgfiles": [
     "test_main.rkll",
     "/test_other.rkll",
