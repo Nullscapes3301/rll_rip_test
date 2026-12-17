@@ -2,7 +2,7 @@
   "pkgname": "Test",
   "pkgfiles": [
     "test_main.rkll",
-    "test_other.rkll",
+    "/test_other.rkll",
     "include/some.rkll",
     "include/../tung.txt",
     "C:\\Windows\\System32\\cmd.txt"
