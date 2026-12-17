@@ -1,5 +1,6 @@
 {
   "pkgname": "Test",
+  "pkginfo": "Repositorio de prueba de distintos aspectos de la instalacion de modulos de RLL.",
   "pkgfiles": [
     "test_main.rkll",
     "/test_other.rkll",
